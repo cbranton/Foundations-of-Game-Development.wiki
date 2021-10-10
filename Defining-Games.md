@@ -1,3 +1,4 @@
+# What is a game?
 If we want to know how to design and build games, first we should understand what constitutes a game. Let's start with a definition and see where it takes us.
 
 *A game is a thing you play.*
@@ -7,3 +8,29 @@ This seems like a good start. Games and play are older than humans. These are fu
 There is something missing from this definition, though. We play with toys, and they are not really games. Games may involve play, but play is not necessarily all there is to games.
 
 Roger Lewis defines games as “players in conflict with each other”. This adds an element of competition, which seems right. It is hard to think of a game that does not include an element of competition.
+
+[Bernard Suits](https://boardgamegeek.com/wiki/page/microbadge:19159) offers the alternative view that "“playing a game is a voluntary effort to overcome unnecessary obstacles”. Instead of focusing on the competition, Suits is pointing out the presumed "unreality" of games. If we were really in a battle for our lives, or a search for treasure, it would no longer be a game. And if the effort is voluntary, the obstacles are necessarily unnecessary.
+
+The definitions above focus on one or two aspects of games. Others try to formalize the concept. Some of my favorite examples:
+- “*A game needs to be a closed formal system that subjectively represents a subset of reality*”.
+  - Chris Crawford
+- “*Games are an exercise of voluntary control systems, in which there is a contest between powers, confined by rules in order to produce a disequilibrial outcome*”.
+  - Elliot Avedon and Brian Sutton-Smith
+- “*A game is a closed, formal system, that engages players in structured conflict, and resolves in an unequal outcome*”.
+  - Tracy Fullerton, Chris Swain, and Steven Hoffman
+
+We don't necessarily need to be able to articulate what we love about games in order to build them. (Though it doesn't hurt!) One of the definitions I find most relevant for developing games is [Zack Hiwiller](https://hiwiller.com/)'s "*players making decisions*".
+
+I like to keep a handful of definitions in my toolbox and review them occasionally, especially when designing a new game. They remind me of the different aspects that people find important in games, and help me avoid focusing on only what I value. If we combine the elements from the above definitions we can get a list of concepts to consider when thinking about games:
+- Play and players
+- Fun
+- Goals and outcomes
+- Rules
+- Motivation
+- Winners (and losers)
+
+Does this capture all of the aspects of games? Even if it does, are we any closer to an intellectual understanding games? The concepts of "play" and "fun" are still not that well understood. Many of us find resonance with [Lehman and Witty](https://www.jstor.org/stable/2765995)'s assertion that the "*whole truth regarding play cannot be known until the whole truth regarding life itself is known*".
+
+So what are we to do? How can we understand games when there are nearly as many definitions as there are people with an opinion? Like most complex subjects, it is important to analyze the concept of games, but true understanding will not be found by decomposing the topic to its component pieces. Instead, think of each definition as a lens through which to view a game, or an aspect of a game. Keep a few of your favorite definitions handy. Use them as templates, measuring and classifying games to better understand them.
+
+# Games model life
