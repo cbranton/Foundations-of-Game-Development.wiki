@@ -34,3 +34,12 @@ Does this capture all of the aspects of games? Even if it does, are we any close
 So what are we to do? How can we understand games when there are nearly as many definitions as there are people with an opinion? Like most complex subjects, it is important to analyze the concept of games, but true understanding will not be found by decomposing the topic to its component pieces. Instead, think of each definition as a lens through which to view a game, or an aspect of a game. Keep a few of your favorite definitions handy. Use them as templates, measuring and classifying games to better understand them.
 
 # Games model life
+Games predate written history. Talus bones, the forerunners of dice, were used in games of chance since at least 3500 BCE. Board games as old as 5000 years have been discovered;  and sports and war games are likely even older.
+Gameplay begins in early childhood
+interest lasts a lifetime
+Important in royal courts
+
+
+Early games -- perhaps all games? -- prepare us for some aspect of living. You will likely specialize in a type of game or aspect of gameplay. It will be necessary to understand the games in that genre. It will be almost as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and other relevant activities.
+
+It is also important to understand the people who will play your games. The audience for a team-based fantasy RPG may be very different than a casual mobile game. Knowing what those people value, 
