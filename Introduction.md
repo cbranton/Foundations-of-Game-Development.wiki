@@ -1,3 +1,5 @@
+# What to know before you start
+
 "Dream the impossible — and go out and make it happen. I walked on the moon. What can't you do?”
 	-- Gene Cernan
 
