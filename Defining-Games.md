@@ -40,6 +40,25 @@ interest lasts a lifetime
 Important in royal courts
 
 
-Early games -- perhaps all games? -- prepare us for some aspect of living. You will likely specialize in a type of game or aspect of gameplay. It will be necessary to understand the games in that genre. It will be almost as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and other relevant activities.
+Early games -- perhaps all games? -- prepare us for some aspect of living. You will likely specialize in a type of game or aspect of gameplay. It will be necessary to understand the games in that genre. Computer games (so far) borrow from board games and IRL games and sports.
+
+ It will be almost as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and other relevant activities.
+
+Stories and interactive fiction.
+Colossal Cave Adventure (1976)
+Adventureland
+Zork
+Mystery House
+
+http://iplayif.com/?story=http%3A%2F%2Fwww.ifarchive.org%2Fif-archive%2Fgames%2Fzcode%2Fzdungeon.z5
+
 
 It is also important to understand the people who will play your games. The audience for a team-based fantasy RPG may be very different than a casual mobile game. Knowing what those people value, 
+
+### Would you like to know more?
+
+[Why the deer and the antelope play](http://fwp.mt.gov/mtoutdoors/HTML/articles/2010/AnimalPlay.htm#.WH4zxPkrIuU)
+
+[Liz England on Interactive Fiction and Twine](http://fwp.mt.gov/mtoutdoors/HTML/articles/2010/AnimalPlay.htm#.WH4zxPkrIuU)
+
+[Ready Player One]() by Ernest Cline. Neuromancer meets Willy Wonka. But for gamers
