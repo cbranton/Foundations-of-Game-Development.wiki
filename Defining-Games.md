@@ -34,7 +34,7 @@ Does this capture all of the aspects of games? Even if it does, are we any close
 So what are we to do? How can we understand games when there are nearly as many definitions as there are people with an opinion? Like most complex subjects, it is important to analyze the concept of games, but true understanding will not be found by decomposing the topic to its component pieces. Instead, think of each definition as a lens through which to view a game, or an aspect of a game. Keep a few of your favorite definitions handy. Use them as templates, measuring and classifying games to better understand them.
 
 # Games model life
-Games predate written history. Talus bones, the forerunners of dice, were used in games of chance since at least 3500 BCE. Board games as old as 5000 years have been discovered;  and sports and war games are likely even older.
+Games predate written history. Talus bones, the forerunners of dice, were used in games of chance since at least 3500 BCE. Board games as old as 5000 years have been discovered;  and sports and war games are likely even older. ![Talus Bones](./img/talus-bones.png)
 Gameplay begins in early childhood
 interest lasts a lifetime
 Important in royal courts
