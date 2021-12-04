@@ -1,5 +1,14 @@
+# Games model life
+
+Games predate written history. Talus bones, the forerunners of dice, were used in games of chance since at least 3500 BCE. Board games as old as 5000 years have been discovered;  and sports and war games are likely even older. ![Talus Bones](./img/talus-bones.png)
+
+Gameplay begins in early childhood, but interest in games and play lasts a lifetime. Early games -- perhaps all games? -- prepare us for some aspect of living. Creating useful and compelling games requires understanding the aspect(s) of life you are modeling.
+
+You will likely specialize in a specific type of game or aspect of gameplay. It will be necessary to understand the games in that genre. It will be just as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and a fair bit about physics.
+
+If we want to know how to design and build games, first we should understand what constitutes a game. Let's start by trying to define games and see where it takes us.
+
 # What is a game?
-If we want to know how to design and build games, first we should understand what constitutes a game. Let's start with a definition and see where it takes us.
 
 *A game is a thing you play.*
 
@@ -33,16 +42,18 @@ Does this capture all of the aspects of games? Even if it does, are we any close
 
 So what are we to do? How can we understand games when there are nearly as many definitions as there are people with an opinion? Like most complex subjects, it is important to analyze the concept of games, but true understanding will not be found by decomposing the topic to its component pieces. Instead, think of each definition as a lens through which to view a game, or an aspect of a game. Keep a few of your favorite definitions handy. Use them as templates, measuring and classifying games to better understand them.
 
-# Games model life
-Games predate written history. Talus bones, the forerunners of dice, were used in games of chance since at least 3500 BCE. Board games as old as 5000 years have been discovered;  and sports and war games are likely even older. ![Talus Bones](./img/talus-bones.png)
-Gameplay begins in early childhood
-interest lasts a lifetime
-Important in royal courts
+## Our definition
 
+We don't need to know everything about games to start building them. A definition that includes a few of the important elements should get us started. For now, let's assume that any game we build will include:
 
-Early games -- perhaps all games? -- prepare us for some aspect of living. You will likely specialize in a type of game or aspect of gameplay. It will be necessary to understand the games in that genre. Computer games (so far) borrow from board games and IRL games and sports.
+1. One or more *players*.
+2. A set of *rules*.
+3. A *starting configuration*.
+4. One or more *end conditions*.
+5. A set of activities or decisions that will lead play from the start configuration to one of the end conditions.
 
- It will be almost as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and other relevant activities.
+Technically, the rules include a description of the other items. The reason we are calling them out separately is to help us structure our software.
+
 
 Stories and interactive fiction.
 Colossal Cave Adventure (1976)
