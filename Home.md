@@ -1,6 +1,6 @@
 # Welcome to Foundations-of-Game-Development
 
-This course is primarily about game development, not game design. Game design is about planning a game. Game development is building it[^1].
+This course is primarily about game development, not game design. Game design is about planning a game. Game development is building it [^1].
 
 The two activities certainly overlap, and virtually all developers engage in some level of design. On a relatively small project, a developer may also serve as a design lead. It is also important for developers to understand game roles and processes beyond just their own. Consequently, we will cover a number of fundamental concepts and activities that go into designing a game. We just won't try to develop skills in most of them.
 
