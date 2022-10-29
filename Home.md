@@ -1,3 +1,4 @@
+![Cover Photo](./img/cover.png)
 # Welcome to Foundations-of-Game-Development
 
 This course is primarily about game development, not game design. Game design is about planning a game. Game development is building it<sup>*</sup>.
@@ -6,7 +7,7 @@ The two activities certainly overlap, and virtually all developers engage in som
 
 I tell students that I have two primary objectives for this course. First, I want to ruin gaming for them through the curse of expertise. This is only partially a joke. By gaining the ability to see games as a combination of rules, story, mechanics, environment, etc., and the tools with which to evaluate each element, they will be largely prevented from playing games with an uncritical eye in the future. They will invariably find themselves criticizing specific elements of games, or attempting to understand how some effect was created.
 
-The second goal is for students to understand the major activities and roles involved in game development, and perhaps which they might see as possibilities for themselves. In some cases, students will realize that none of the roles suit them, or that playing games turns out to be much more fun than building them. That is okay, too. It is definitely better to discover halfway through the first class that game dev is not for you, rather than two years into a professional career.
+The second goal is for students to understand the major activities and roles involved in game development, and perhaps which they might see as possibilities for themselves. In some cases, students will realize that none of the roles suit them, or that playing games turns out to be much more fun than building them. That is okay, too. It is definitely better to discover halfway through the first course that game dev is not for you, rather than two years into a professional career.
 
 [Let's Get Started!](Introduction)
 
