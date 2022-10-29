@@ -1,4 +1,5 @@
-![Cover Photo](./img/cover.png)
+![](./img/cover.png)
+
 # Welcome to Foundations-of-Game-Development
 
 This course is primarily about game development, not game design. Game design is about planning a game. Game development is building it<sup>*</sup>.
