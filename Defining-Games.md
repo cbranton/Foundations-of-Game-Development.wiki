@@ -8,7 +8,9 @@ Gameplay begins in early childhood, but interest in games and play lasts a lifet
 
 As you gain skills, you will likely specialize in a specific type of game or aspect of gameplay. It will be necessary to understand the games in that genre. It will be just as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and a fair bit about physics.
 
-If we want to know how to design and build games, first we should understand what constitutes a game. Let's start by trying to define games and see where it takes us.
+If we want to know how to design and build games, first we should understand what constitutes a game. (*It is also important to understand the people who will play your games. The audience for a team-based fantasy RPG may be very different than a casual mobile game. We will consider this in a future session*.)
+
+Let's start by trying to define games and see where it takes us.
 
 # What is a game?
 
@@ -58,16 +60,17 @@ We don't need to know everything about games to start building them. A definitio
 Technically, the rules include a description of the other items. The reason we are calling them out separately is to help us structure our software.
 
 
-Stories and interactive fiction.
-Colossal Cave Adventure (1976)
-Adventureland
-Zork
-Mystery House
+## What next?
 
-http://iplayif.com/?story=http%3A%2F%2Fwww.ifarchive.org%2Fif-archive%2Fgames%2Fzcode%2Fzdungeon.z5
+So where do we start? We could examine in detail each of the aspects we have mentioned so far, but where is the fun in that? First, try the activity below. Then we will look at some of the earliest popular games and try our hands at creating soemething similar.
+
+### Activity: Defining Games
 
 
-It is also important to understand the people who will play your games. The audience for a team-based fantasy RPG may be very different than a casual mobile game. Knowing what those people value, 
+Watch this [Crash Course video on games](https://www.youtube.com/watch?v=QPqR2wOs8WI). Find at least two definitions for games, and one for play, on the Internet. Write them down. How do they apply to the games you listed in our first assignment? (Feel free to have an AI agent write one of your definitions as long as you identify it as such and provide a short reflection on how well you think it did.)
+
+### [Next: Text-based games](Text-Based-Games)
+
 
 ### Would you like to know more?
 
