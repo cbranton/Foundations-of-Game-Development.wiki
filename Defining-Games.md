@@ -1,10 +1,12 @@
 # Games model life
 
-Games predate written history. Talus bones, the forerunners of dice, were used in games of chance since at least 3500 BCE. Board games as old as 5000 years have been discovered;  and sports and war games are likely even older. ![Talus Bones](./img/talus-bones.png)
+Games predate written history. Talus bones, the forerunners of dice, were used in games of chance since at least 3500 BCE. Board games as old as 5000 years have been discovered;  and sports and war games are likely even older.
+
+![Talus Bones](./img/talus-bones.png)
 
 Gameplay begins in early childhood, but interest in games and play lasts a lifetime. Early games -- perhaps all games? -- prepare us for some aspect of living. Creating useful and compelling games requires understanding the aspect(s) of life you are modeling.
 
-You will likely specialize in a specific type of game or aspect of gameplay. It will be necessary to understand the games in that genre. It will be just as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and a fair bit about physics.
+As you gain skills, you will likely specialize in a specific type of game or aspect of gameplay. It will be necessary to understand the games in that genre. It will be just as important to learn more about the aspect(s) of real life to which the genre relates. In other words, study the domains and ecosystems of your games, as well as the broader culture. For example, if you specialize in combat games, you may want to study Sun Tzu's *Art of War* and von Clausewitz' *On War*. For parkour or platformers, learn fundamentals of gymnastics, obstacles courses, and a fair bit about physics.
 
 If we want to know how to design and build games, first we should understand what constitutes a game. Let's start by trying to define games and see where it takes us.
 
@@ -14,7 +16,7 @@ If we want to know how to design and build games, first we should understand wha
 
 This seems like a good start. Games and play are older than humans. These are fundamental to growth and development of (at least) higher mammals. Our desire to play extends throughout our lives.
 
-There is something missing from this definition, though. We play with toys, and they are not really games. Games may involve play, but play is not necessarily all there is to games.
+There is something missing from this definition, though. We play with toys, and they are not really games. Games may involve play, but play is not necessarily all there is to a game.
 
 Roger Lewis defines games as “players in conflict with each other”. This adds an element of competition, which seems right. It is hard to think of a game that does not include an element of competition.
 
@@ -30,7 +32,8 @@ The definitions above focus on one or two aspects of games. Others try to formal
 
 We don't necessarily need to be able to articulate what we love about games in order to build them. (Though it doesn't hurt!) One of the definitions I find most relevant for developing games is [Zack Hiwiller](https://hiwiller.com/)'s "*players making decisions*".
 
-I like to keep a handful of definitions in my toolbox and review them occasionally, especially when designing a new game. They remind me of the different aspects that people find important in games, and help me avoid focusing on only what I value. If we combine the elements from the above definitions we can get a list of concepts to consider when thinking about games:
+I like to keep a handful of definitions in my toolbox and review them occasionally, especially when designing a new game. They remind me of the different aspects that people find important in games, and remind me not to focus only on what I value. If we combine the elements from the above definitions we can get a list of concepts to consider when thinking about games:
+
 - Play and players
 - Fun
 - Goals and outcomes
@@ -38,9 +41,9 @@ I like to keep a handful of definitions in my toolbox and review them occasional
 - Motivation
 - Winners (and losers)
 
-Does this capture all of the aspects of games? Even if it does, are we any closer to an intellectual understanding games? The concepts of "play" and "fun" are still not that well understood. Many of us find resonance with [Lehman and Witty](https://www.jstor.org/stable/2765995)'s assertion that the "*whole truth regarding play cannot be known until the whole truth regarding life itself is known*".
+Does this capture all of the aspects of games? Even if it does, does it bring us any closer to an intellectual understanding of games? The concepts of "play" and "fun" are still not that well understood. Many of us find resonance with [Lehman and Witty](https://www.jstor.org/stable/2765995)'s assertion that the "*whole truth regarding play cannot be known until the whole truth regarding life itself is known*".
 
-So what are we to do? How can we understand games when there are nearly as many definitions as there are people with an opinion? Like most complex subjects, it is important to analyze the concept of games, but true understanding will not be found by decomposing the topic to its component pieces. Instead, think of each definition as a lens through which to view a game, or an aspect of a game. Keep a few of your favorite definitions handy. Use them as templates, measuring and classifying games to better understand them.
+So what are we to do? How can we understand games when there are nearly as many definitions as there are people with an opinion? Like most complex subjects, it is important to analyze the concept of games, but true understanding will not come from decomposing the topic to its component pieces. Instead, think of each definition as a lens through which to view a game, or an aspect of a game. Keep a few of your favorite definitions handy. Use them as templates, measuring and classifying games to better understand them.
 
 ## Our definition
 

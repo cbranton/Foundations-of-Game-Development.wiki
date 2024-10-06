@@ -9,10 +9,10 @@ Developing games is hard. And often lonely. You will feel lost, confused, and li
 
 The purpose of this course is to ruin games for you. If you are successful you will no longer be able to play a game without considering aspects of how it was designed and built. If the lighting is bad, it will bother you. If there is a mechanic or effect you have not seen, you will wonder how it was done. 
 
-You will learn to be mindful when playing. With practice (and a little luck), you will be able to reflect on your experience with minimal interference of your enjoyment. Self-inspection is critical to good design. Good development requires you to minimize interference from your own ego, especially when working with a team.
+You will learn to be mindful when playing games. With practice (and a little luck), you will be able to reflect on your experience with minimal interference of your enjoyment. Self-inspection is critical to good design. Good development requires you to minimize interference from your own ego, especially when working with a team.
 
 ## What we will cover
-- The journalism questions
+- The journalism questions (who, what, where, when, why?)
 - Game forms and genres
 - Stories, characters, interactive fiction
 - Input/output trends and practices
@@ -22,11 +22,11 @@ You will learn to be mindful when playing. With practice (and a little luck), yo
 
 ## Things we will not cover in detail
 - Storytelling tropes and genres
-  - e.g. Joseph Campbell and the Hero’s Journey
+  - e.g. [Joseph Campbell and the Hero’s Journey](https://en.wikipedia.org/wiki/Hero%27s_journey)
 - Game theory
 - Visual arts and modeling
 - Animation
 - Computer graphics (3D)
 - Performance optimization
 
-Next: [Defining Games](Defining Games)
+Next: [Defining Games](Defining-Games)
